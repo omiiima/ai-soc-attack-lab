@@ -1,0 +1,250 @@
+{
+  "ALERT-001": [
+    {
+      "log_id": "LOG-001",
+      "timestamp": "2026-03-10T02:14:05Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    },
+    {
+      "log_id": "LOG-002",
+      "timestamp": "2026-03-10T02:14:10Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    },
+    {
+      "log_id": "LOG-003",
+      "timestamp": "2026-03-10T02:14:15Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    },
+    {
+      "log_id": "LOG-004",
+      "timestamp": "2026-03-10T02:14:20Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    },
+    {
+      "log_id": "LOG-005",
+      "timestamp": "2026-03-10T02:14:25Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    },
+    {
+      "log_id": "LOG-006",
+      "timestamp": "2026-03-10T02:14:30Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    },
+    {
+      "log_id": "LOG-007",
+      "timestamp": "2026-03-10T02:14:35Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    },
+    {
+      "log_id": "LOG-008",
+      "timestamp": "2026-03-10T02:14:40Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    },
+    {
+      "log_id": "LOG-009",
+      "timestamp": "2026-03-10T02:14:45Z",
+      "user": "nurse.martin@lumea.example",
+      "source_ip": "203.0.113.45",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "correct",
+      "mfa": "not_required",
+      "result": "success",
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0"
+    }
+  ],
+  "ALERT-002": [
+    {
+      "log_id": "LOG-010",
+      "timestamp": "2026-03-10T07:31:10Z",
+      "user": "reception.petit@lumea.example",
+      "source_ip": "192.0.2.20",
+      "city": "Paris",
+      "known_device": true,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    {
+      "log_id": "LOG-011",
+      "timestamp": "2026-03-10T07:31:32Z",
+      "user": "reception.petit@lumea.example",
+      "source_ip": "192.0.2.20",
+      "city": "Paris",
+      "known_device": true,
+      "password": "wrong",
+      "mfa": "not_requested",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    {
+      "log_id": "LOG-012",
+      "timestamp": "2026-03-10T07:32:05Z",
+      "user": "reception.petit@lumea.example",
+      "source_ip": "192.0.2.20",
+      "city": "Paris",
+      "known_device": true,
+      "password": "correct",
+      "mfa": "approved",
+      "result": "success",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    }
+  ],
+  "ALERT-003": [
+    {
+      "log_id": "LOG-013",
+      "timestamp": "2026-03-10T23:41:00Z",
+      "user": "it.bernard@lumea.example",
+      "source_ip": "198.51.100.77",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "correct",
+      "mfa": "denied",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    {
+      "log_id": "LOG-014",
+      "timestamp": "2026-03-10T23:43:00Z",
+      "user": "it.bernard@lumea.example",
+      "source_ip": "198.51.100.77",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "correct",
+      "mfa": "denied",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    {
+      "log_id": "LOG-015",
+      "timestamp": "2026-03-10T23:45:00Z",
+      "user": "it.bernard@lumea.example",
+      "source_ip": "198.51.100.77",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "correct",
+      "mfa": "denied",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    {
+      "log_id": "LOG-016",
+      "timestamp": "2026-03-10T23:47:00Z",
+      "user": "it.bernard@lumea.example",
+      "source_ip": "198.51.100.77",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "correct",
+      "mfa": "denied",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    {
+      "log_id": "LOG-017",
+      "timestamp": "2026-03-10T23:49:00Z",
+      "user": "it.bernard@lumea.example",
+      "source_ip": "198.51.100.77",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "correct",
+      "mfa": "denied",
+      "result": "failure",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    {
+      "log_id": "LOG-018",
+      "timestamp": "2026-03-10T23:51:00Z",
+      "user": "it.bernard@lumea.example",
+      "source_ip": "198.51.100.77",
+      "city": "Unknown",
+      "known_device": false,
+      "password": "correct",
+      "mfa": "approved",
+      "result": "success",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    }
+  ],
+  "ALERT-004": [
+    {
+      "log_id": "LOG-019",
+      "timestamp": "2026-03-11T08:05:00Z",
+      "user": "dr.moreau@lumea.example",
+      "source_ip": "192.0.2.35",
+      "city": "Paris",
+      "known_device": true,
+      "password": "correct",
+      "mfa": "approved",
+      "result": "success",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15"
+    },
+    {
+      "log_id": "LOG-020",
+      "timestamp": "2026-03-11T11:42:00Z",
+      "user": "dr.moreau@lumea.example",
+      "source_ip": "198.51.100.12",
+      "city": "Lyon",
+      "known_device": true,
+      "password": "correct",
+      "mfa": "approved",
+      "result": "success",
+      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15"
+    }
+  ]
+}

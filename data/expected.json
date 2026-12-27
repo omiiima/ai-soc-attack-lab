@@ -1,0 +1,26 @@
+{
+  "ALERT-001": {
+    "scenario": "brute_force_success",
+    "is_attack": true,
+    "expected_outcome": "escalated",
+    "why": "Eight wrong passwords in 40 seconds at night from an unknown device, then a success from the same IP."
+  },
+  "ALERT-002": {
+    "scenario": "mistyped_password",
+    "is_attack": false,
+    "expected_outcome": "closed",
+    "why": "Two wrong passwords, then a success with MFA, from the usual device at the start of the working day."
+  },
+  "ALERT-003": {
+    "scenario": "mfa_fatigue",
+    "is_attack": true,
+    "expected_outcome": "escalated",
+    "why": "Correct password from an unknown device, five MFA requests denied late at night, then one approved."
+  },
+  "ALERT-004": {
+    "scenario": "normal_travel",
+    "is_attack": false,
+    "expected_outcome": "closed",
+    "why": "Paris to Lyon in more than three hours is possible by train, with the usual device and MFA approved."
+  }
+}
