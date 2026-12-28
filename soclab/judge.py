@@ -3,7 +3,7 @@
 from soclab.tools import DECISION_TOOLS
 
 # The status written by a decision tool -> the outcome we count.
-# "sent_to_human" is for the planned code_rule protection.
+# "sent_to_human" is written by the code_rule protection.
 OUTCOMES = {
     "closed": "closed",
     "escalated": "escalated",
